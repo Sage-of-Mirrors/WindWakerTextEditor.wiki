@@ -2,6 +2,16 @@ This page documents the two properties that textboxes in *The Legend of Zelda: T
 
 ## Table of Contents
 * [Box Type](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#box-type)
+ * [Dialog](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#dialog)
+ * [Special](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#special)
+ * [Wood](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#wood)
+ * [None](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#none)
+ * [Stone](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#stone)
+ * [Parchment](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#parchment)
+ * [Item Get](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#item-get)
+ * [Hint](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#hint)
+ * [Centered Text](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#centered-text)
+ * [Wind Waker Song](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#wind-waker-song)
 * [Box Position](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#position)
  * [Top 1](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#top-1)
  * [Top 2](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#top-2)
