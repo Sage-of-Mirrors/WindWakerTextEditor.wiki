@@ -7,7 +7,7 @@ It is a work in progress. Pages will be added as time permits.
 ##Table of Contents
 * **Formats**
  * [BMG (Text bank)](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/BMG-(Message-Bank))
- * BMC (Color bank)
+ * [BMC (Color bank)](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/BMC-(Color-Bank))
 * **Editor**
  * Getting Started
  * Interface
