@@ -11,5 +11,5 @@ It is a work in progress. Pages will be added as time permits.
 * **Editor**
  * Getting Started
  * Interface
- * Textboxes
+ * [Textbox Information](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Textbox-Information)
  * Control Tags
