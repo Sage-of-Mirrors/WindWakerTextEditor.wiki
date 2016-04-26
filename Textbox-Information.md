@@ -64,7 +64,7 @@ This box is used for things involving the Wind Waker, such as displaying what so
 This textbox type displays text with no box. Though it used during the prologue, it is glitchy when used in-game.
 
 ## Box Position
-*The Wind Waker* appears to have 5 unique settings for the textbox's position on the screen. However, the differences between Top 1/Top 2 and Bottom 1/Bottom 2 are unknown, as they appear to be the same. The position settings are described here.
+*The Wind Waker* appears to have 5 unique settings for the textbox's position on the screen. However, the differences between Top 1/Top 2 and Bottom 1/Bottom 2 are unknown, as they appear to be the same. The position settings are described here. The position of the textbox can be changed in the editor by changing the value of the Box Position field.
 
 ### Top 1
 ![Top 1](http://i.imgur.com/L6UEkir.png)
