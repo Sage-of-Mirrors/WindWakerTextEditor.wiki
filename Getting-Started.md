@@ -1,7 +1,7 @@
 This page describes how to set up the text editor, along with some other important topics.
 
 ## Table of Contents
-* [Getting the Text Archive](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#Getting-the-Text-Archive)
+* [Getting the Text Archive](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#getting-the-text-archive)
 * [Replacing the Text Archive](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#Replacing-the-Text-Archive)
 * [Message IDs](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#Message-IDs)
 
