@@ -9,7 +9,7 @@ It is a work in progress. Pages will be added as time permits.
  * [BMG (Text bank)](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/BMG-(Message-Bank))
  * [BMC (Color bank)](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/BMC-(Color-Bank))
 * **Editor**
- * Getting Started
+ * [Getting Started](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started)
  * [Interface](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Interface)
  * [Textbox Information](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Textbox-Information)
  * [Control Tags](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Control-Tags)
