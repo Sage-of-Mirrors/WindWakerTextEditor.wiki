@@ -12,4 +12,4 @@ It is a work in progress. Pages will be added as time permits.
  * Getting Started
  * Interface
  * [Textbox Information](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Textbox-Information)
- * Control Tags
+ * [Control Tags](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Control-Tags)
