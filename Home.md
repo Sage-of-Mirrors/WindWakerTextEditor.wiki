@@ -13,3 +13,4 @@ It is a work in progress. Pages will be added as time permits.
  * [Interface](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Interface)
  * [Textbox Information](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Textbox-Information)
  * [Control Tags](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Control-Tags)
+ * [Draw Types](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Draw-Types)
