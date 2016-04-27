@@ -11,6 +11,6 @@ There are three text **drawing types** in *The Wind Waker*.
 This type draws by character, but the text cannot be forced to draw at once by pressing A. The play must wait for the text to finish drawing before moving on.
 
 ## Instantly
-[Demonstration Video](https://www.youtube.com/watch?v=EMubXmvIVlM)
+![Demonstration Video](https://giant.gfycat.com/DiligentUnrealisticDevilfish.gif)
 
 "Instant" drawing is when the text is drawn to the screen all at once, with no delay.
