@@ -25,7 +25,7 @@ This page describes the interface of the text editor and what each field represe
 
 * **Lines per Box** The maximum number of lines of text that are displayed in a textbox at one time.
 
-* **Item ID** The ID of the item whose image is displayed in the textbox. The Box Type must be Item_Get for the image to be displayed.
+* **Item ID** The ID of the item whose image is displayed in the textbox. The Box Type must be Item_Get for the image to be displayed. A list of all the item IDs in *The Wind Waker* can be found [here](http://wiki.cloudmodding.com/tww/Item_ID_Table).
 
 ## Misc.
 ![Misc Image](http://i.imgur.com/tKCVSA5.png)
