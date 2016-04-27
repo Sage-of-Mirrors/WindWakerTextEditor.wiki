@@ -12,7 +12,7 @@ This page documents the two properties that textboxes in *The Legend of Zelda: T
  * [Hint](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#hint)
  * [Centered Text](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#centered-text)
  * [Wind Waker Song](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#wind-waker-song)
-* [Box Position](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#position)
+* [Box Position](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#box-position)
  * [Top 1](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#top-1)
  * [Top 2](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#top-2)
  * [Center](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#center)
