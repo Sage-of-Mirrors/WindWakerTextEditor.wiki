@@ -21,7 +21,7 @@ This page describes the interface of the text editor and what each field represe
 
 * **Box Position** The position of the textbox on the screen. These options represent pre-defined locations on-screen, and these definitions are explained [here](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/textbox-information#box-position).
 
-* **Initial Draw Type** The draw type that the textbox begins to draw with. Information on the available draw types can be found [here](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Draw-Types)
+* **Initial Draw Type** The draw type that the textbox begins to draw with. Information on the available draw types can be found [here](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Draw-Types).
 
 * **Lines per Box** The maximum number of lines of text that are displayed in a textbox at one time.
 
