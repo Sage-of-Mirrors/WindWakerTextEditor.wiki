@@ -2,8 +2,8 @@ This page describes how to set up the text editor, along with some other importa
 
 ## Table of Contents
 * [Getting the Text Archive](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#getting-the-text-archive)
-* [Replacing the Text Archive](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#Replacing-the-Text-Archive)
-* [Message IDs](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#Message-IDs)
+* [Replacing the Text Archive](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#replacing-the-text-archive)
+* [Message IDs](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/Getting-Started#message-ids)
 
 ## Getting the Text Archive
 
@@ -36,4 +36,6 @@ Back in GCRebuilder, close the ISO if it is still open. In the tool bar, go to R
 
 ## Message IDs
 
-To-do
+Every message in the [BMG](https://github.com/Sage-of-Mirrors/WPFTextEditor/wiki/BMG-(Message-Bank)) file is assigned a unique ID number. The game uses this number to look up messages whenever it needs to, such as when the player reads a sign or when a character begins to speak. Related messages typically have sequential IDs. Some message IDs are not used by any message, for unknown reasons. When the text editor adds a new message to the list, it will search for the highest ID in the list, add one to it, and assign that new ID to the new message.
+
+While the editor allows for the deletion of messages, it is inadvisable to delete any messages that the player may come across normally. Without a message that has the ID the game is searching for, it may crash or cause unwanted behavior.
