@@ -25,7 +25,7 @@ When *The Wind Waker*'s text has been edited and is ready to be placed back into
 
 If GCRebuilder refuses to import the edited archive, showing the message "File to import is too large", this means that the edited archive is larger in size than the original. There are two ways to resolve this issue:
 
-**Compress the archive.** To-do
+**Compress the archive.** In the text editor's tool bar, go to Options -> Compress on Save. Make sure it is selected, and save the edited text archive again. When the editor finishes, the archive will be compressed, reducing its file size drastically. It should now import into the ISO with GCRebuilder without an error message.
 
 **Rebuild the ISO.** To do this, go to the top of the tree in GCRebuilder and right click on the disc icon that says "root." Click "Export...", find a place to save the folder to, hit OK, and wait for the program to finish. 
 
