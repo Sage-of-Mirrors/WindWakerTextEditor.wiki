@@ -23,7 +23,7 @@ Right-click on bmgres.arc, and select "Export..." Save it to a convenient place,
 
 When *The Wind Waker*'s text has been edited and is ready to be placed back into the game, open the game once more with GCRebuilder. Navigate back to bmgres.arc in the tree, like above, but this time right-click and select "Import...". Navigate to the edited archive and hit OK. Once that is done, the edited text will be displayed in-game.
 
-If GCRebuilder refuses to import the edited archive, showing the message "File to import is too large", there are two ways to resolve the issue:
+If GCRebuilder refuses to import the edited archive, showing the message "File to import is too large", this means that the edited archive is larger in size than the original. There are two ways to resolve this issue:
 
 **Compress the archive.** To-do
 
