@@ -1,0 +1,15 @@
+There are three text **drawing types** in *The Wind Waker*.
+
+## By Character (Skippable)
+[Demonstration Video](https://www.youtube.com/watch?v=fNH_QKKjGmw)
+
+"By character" drawing is when the text is drawn one character at a time, as shown in the video above. This type is skippable - that is, the text can be forced to appear instantly by pressing the A button.
+
+## Instantly
+[Demonstration Video](https://www.youtube.com/watch?v=EMubXmvIVlM)
+
+"Instant" drawing is when the text is drawn to the screen all at once, with no delay.
+
+## By Character (Unskippable)
+
+This type draws by character, but the text cannot be forced to draw at once by pressing A. The play must wait for the text to finish drawing before moving on.
