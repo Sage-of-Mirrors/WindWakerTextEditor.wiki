@@ -27,17 +27,17 @@ This tag changes the color of the text. X is the index of a color from the [BMC]
 
 The default colors in *The Wind Waker* are described below.
 
-Index | Color
------ | -----
-    0 | White
-    1 | Red
-    2 | Green
-    3 | Blue
-    4 | Yellow
-    5 | Cyan
-    6 | Magenta
-    7 | Gray
-    8 | Orange
+| Index | Color |
+| ----- | ----- |
+|     0 | White |
+|     1 | Red   |
+|     2 | Green |
+|     3 | Blue  |
+|     4 | Yellow|
+|     5 | Cyan  |
+|     6 | Magenta |
+|     7 | Gray  |
+|     8 | Orange|
 
 ## \<icon:x\>
 This tag inserts an image into the text at the location of the tag. Here, x is the image to show. Most of the images are related to the controller (face buttons, control stick, C-stick, D-pad), but there are three other images - a heart, a music note, and the target starburst icon.
