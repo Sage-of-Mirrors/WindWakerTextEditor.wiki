@@ -6,9 +6,9 @@ This page describes the interface of the text editor and what each field represe
 ![Message panel image](http://i.imgur.com/N933Q7X.png)
 
 * **Search Box** This allows the messages to be filtered by the text they contain or other search parameters. The three methods of searching are:
- * **Text Search** Any string can be searched for by entering it in this box. For example, entering Orca will display all the messages that contain the string "Orca".
- * **Message ID Search** Entering "msgid:" followed by a message ID will display the message that that ID, if it exists. For example, msgid:20 will search for a message with an ID of 20. This is useful for looking up the messages that are referred to by their ID by the game.
- * **Item ID Search** Entering "itemid:" followed by the item ID will display all the messages that use the specified item ID in their Item ID field. For example, itemid:80 will search for all the messages that use the item ID of 80, the empty bottle. A list of all items and IDs in *The Wind Waker* can be found [here](http://wiki.cloudmodding.com/tww/Item_ID_Table).
+  * **Text Search** Any string can be searched for by entering it in this box. For example, entering Orca will display all the messages that contain the string "Orca".
+  * **Message ID Search** Entering "msgid:" followed by a message ID will display the message that that ID, if it exists. For example, msgid:20 will search for a message with an ID of 20. This is useful for looking up the messages that are referred to by their ID by the game.
+  * **Item ID Search** Entering "itemid:" followed by the item ID will display all the messages that use the specified item ID in their Item ID field. For example, itemid:80 will search for all the messages that use the item ID of 80, the empty bottle. A list of all items and IDs in *The Wind Waker* can be found [here](http://wiki.cloudmodding.com/tww/Item_ID_Table).
 
 * **Message Panel** The currently loaded list of messages will be displayed here.
 
