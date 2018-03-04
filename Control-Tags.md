@@ -1,4 +1,6 @@
-The games use binary codes called "control codes" to modify the text as it draws. When rendered in the editor, these codes are known as **control tags** and are represented as text enclosed in chevrons - the < and > symbols.
+The games use binary codes called "control codes" to modify the text as it draws. When rendered in the editor, these codes are known as **control tags**. The are signaled by the escape character '\\\' followed by opening and closing chevrons, the < and > symbols.
+
+The context menu for the message textbox, opened by right-clicking the textbox, has options for easy insertion of control tags.
 
 ## Table of Contents
 * [\\\<animation:x\>](https://github.com/Sage-of-Mirrors/WindWakerTextEditor/wiki/control-tags#animationx)
